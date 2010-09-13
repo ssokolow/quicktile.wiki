@@ -9,6 +9,7 @@ h2. Known Bugs and Caveats:
 See "apidocs/bug-index.html":http://ssokolow.github.com/quicktile/apidocs/bug-index.html
 
 h2. Future Plans: (If possible)
+* Finish tidying up and debugging what already exists.
 * Unit-tests (possibly with "Nose":http://code.google.com/p/python-nose/) and "LDTP":http://ldtp.freedesktop.org/wiki/ tests.
 * GTK+-based keybinding GUI
 ** KDE-style hotkey-binding buttons
