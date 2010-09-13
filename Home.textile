@@ -8,7 +8,7 @@ h2. Known Bugs and Caveats:
 
 See "apidocs/bug-index.html":http://ssokolow.github.com/quicktile/apidocs/bug-index.html
 
-h2. Future Plans: (If possible)
+h2. Future Plans:
 * Finish tidying up and debugging what already exists.
 * Unit-tests (possibly with "Nose":http://code.google.com/p/python-nose/) and "LDTP":http://ldtp.freedesktop.org/wiki/ tests.
 ** ...including some kind of data gathering extension so people whose tests are failing can easily and reliably report what window manager they're using and any other details necessary to replicate the bug.
