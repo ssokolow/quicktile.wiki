@@ -6,7 +6,7 @@ This page is intended only as a quick jot-pad so the author can easily keep trac
 
 h2. Known Bugs and Caveats:
 
-See "apidocs/bug-index.html":http://ssokolow.github.com/quicktile/apidocs/bug-index.html
+See: "apidocs/bug-index.html":http://ssokolow.github.com/quicktile/apidocs/bug-index.html
 
 h2. Future Plans:
 * Finish tidying up and debugging what already exists.
@@ -20,3 +20,9 @@ h2. Future Plans:
 ** Transparent to unbound clicks (Could take a while. I only vaguely know it's possible.) and visually transparent if compositing is enabled.
 ** Support for scrollwheel-based desktop switching
 * "Welding" windows together (Comparative testing of various approaches needed)
+
+h2. Q: QuickTile doesn't meet my needs. What can I do?
+
+Assuming you don't feel like either contributing code or waiting, the Wikipedia "Tiling window manager":https://secure.wikimedia.org/wikipedia/en/wiki/Tiling_window_manager page does contain a section listing tiling utilities for X11 desktops. (Windows too, for that matter)
+
+QuickTile does not and will not support MacOS (though, depending on how complete X11.app is, it _may_ work) so OSX users are invited to visit "StackOverflow":http://stackoverflow.com/questions/273242/is-there-anything-like-winsplit-revolution-for-mac-os-x for a list of alternatives.
