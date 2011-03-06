@@ -2,7 +2,7 @@ h1. About QuickTile
 
 QuickTile is an in-development utility for X11-based desktops (Linux, *BSD, etc.) intended to provide the functionality of a tiling window manager without requiring a complete re-implementation of theming, floating window support, etc. (It's a WinSplit Revolution clone for Linux users who just want to add tiling features to their existing desktop) At present, QuickTile is very incomplete, but the basic tiling functionality does work.
 
-This page is intended only as a quick jot-pad so the author can easily keep track of spontaneous bits of inspiration. Further information on QuickTile can be had on the main website at http://ssokolow.github.com/quicktile/.
+This page is intended only as a quick jot-pad so the author can easily keep track of spontaneous bits of inspiration. Further information on QuickTile can be had on the main website at [[http://ssokolow.github.com/quicktile/]].
 
 h2. Known Bugs and Caveats:
 
