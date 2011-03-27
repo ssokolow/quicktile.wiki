@@ -21,6 +21,15 @@ h2. Future Plans:
 ** Support for scrollwheel-based desktop switching
 * "Welding" windows together (Comparative testing of various approaches needed)
 
+h2. Q: QuickTile resizes but doesn't move my windows. What do I do?
+
+Some window managers can be set to ignore requests by applications to move your windows. It's supposed to let you assert dominance over certain kinds of badly-designed applications but, because QuickTile is also an ordinary application in the eyes of the window manager, it's also affected.
+
+Under Metacity, you can disable this behaviour with the following command:
+```bash
+gconftool-2 --set "/apps/metacity/general/disable_workarounds" false --type bool
+```
+
 h2. Q: QuickTile doesn't meet my needs. What can I do?
 
 Assuming you don't feel like either contributing code or waiting, the Wikipedia "Tiling window manager":https://secure.wikimedia.org/wikipedia/en/wiki/Tiling_window_manager page does contain a section listing tiling utilities for X11 desktops. (Windows too, for that matter)
