@@ -6,7 +6,7 @@ This page is intended only as a quick jot-pad so the author can easily keep trac
 
 h2. Known Bugs and Caveats:
 
-See: "apidocs/bug-index.html":http://ssokolow.github.com/quicktile/apidocs/bug-index.html
+See the "Issue Tracker":https://github.com/ssokolow/quicktile/issues and "apidocs/bug-index.html":http://ssokolow.github.com/quicktile/apidocs/bug-index.html
 
 h2. Future Plans:
 * Finish tidying up and debugging what already exists.
