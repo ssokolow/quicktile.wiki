@@ -21,6 +21,14 @@ h2. Future Plans:
 ** Support for scrollwheel-based desktop switching
 * "Welding" windows together (Comparative testing of various approaches needed)
 
+h2. Q: I have monitors of different sizes. How do I make QuickTile work properly?
+
+This happens because the current (easy) method QuickTile uses to avoid overlapping your DE's widget panels (the @_NET_WORKAREA@ WM hint) can only return a rectangle.
+
+If you don't mind QuickTile positioning your windows under/over any widget panels your desktop environment provides, you can run QuickTile with the @--no-workarea@ switch to fix the problem.
+
+If neither choice really appeals to you and you have more free time than I do (usually none), QuickTile's source code contains partial instructions for implementing a more involved but more correct alternative.
+
 h2. Q: QuickTile resizes but doesn't move my windows. What do I do?
 
 Some window managers can be set to ignore requests by applications to move your windows. It's supposed to let you assert dominance over certain kinds of badly-designed applications but, because QuickTile is also an ordinary application in the eyes of the window manager, it's also affected.
