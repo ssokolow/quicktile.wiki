@@ -1,6 +1,7 @@
 * Finish tidying up and debugging what already exists.
 * Unit-tests (possibly with "Nose":http://code.google.com/p/python-nose/) and "LDTP":http://ldtp.freedesktop.org/wiki/ tests.
 ** ...including some kind of data gathering extension so people whose tests are failing can easily and reliably report what window manager they're using and any other details necessary to replicate the bug.
+* Keybindings to dynamically resize the rows and columns which windows are snapped to.
 * GTK+-based keybinding GUI
 ** KDE-style hotkey-binding buttons
 ** "gtkexcepthook.py":http://github.com/ssokolow/timeclock/blob/master/gtkexcepthook.py for more intuitive unhandled exception behaviour.
