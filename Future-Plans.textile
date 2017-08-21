@@ -5,7 +5,6 @@
 * Keybindings which act as a directional alternative to Alt-Tab.
 * GTK+-based keybinding GUI
 ** KDE-style hotkey-binding buttons
-** "gtkexcepthook.py":http://github.com/ssokolow/timeclock/blob/master/gtkexcepthook.py for more intuitive unhandled exception behaviour.
 * Active Corner Implementation
 ** Using un-managed, shaped 4x4 windows to give the appearance of rounded corners on desktops without compositing
 ** Transparent to unbound clicks (Could take a while. I only vaguely know it's possible.) and visually transparent if compositing is enabled.
