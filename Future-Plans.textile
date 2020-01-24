@@ -1,7 +1,5 @@
-* Finish tidying up and debugging what already exists.
-* Finish writing the "Nose":http://code.google.com/p/python-nose/ unit tests and start on some "LDTP":http://ldtp.freedesktop.org/wiki/ integration tests.
-** ...including some kind of data gathering extension so people whose tests are failing can easily and reliably report what window manager they're using and any other details necessary to replicate the bug.
-* Keybindings to dynamically resize the rows and columns which windows are snapped to.
+* Fix the issues in the issue tracker
+* Clear out the TODOs in the code and manual
 * Keybindings which act as a directional alternative to Alt-Tab.
 * GTK+-based keybinding GUI
 ** KDE-style hotkey-binding buttons
